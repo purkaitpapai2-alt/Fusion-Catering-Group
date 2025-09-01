@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fusion Catering Group | Kolkata Catering • Indian Cuisine • Bookings</title>
+  <meta name="description" content="Fusion Catering Group — Kolkata based premium Indian cuisine catering. Best service, hospitality, quality food. Book events, corporate catering, weddings and more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --mustard:#E0A100; /* Mustard Yellow */
+      --coral:#FF6B6B;  /* Coral Red */
+      --mint:#3DDC97;   /* Mint Green */
+      --ink:#111827;    /* Slate/Ink */
+    }
+    html{scroll-behavior:smooth}
+    body{font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';}
+    .badge{box-shadow:0 4px 14px rgba(0,0,0,.08)}
+  </style>
+  <!-- Open Graph -->
+  <meta property="og:title" content="Fusion Catering Group — Kolkata Catering" />
+  <meta property="og:description" content="Premium Indian cuisine catering. Best service • Quality food • Hospitality." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://picsum.photos/1200/630?food" />
+  <meta property="og:locale" content="en_IN" />
+  
+  <!-- LocalBusiness Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEvent",
+    "name": "Fusion Catering Group",
+    "areaServed": "Kolkata, West Bengal",
+    "sameAs": ["https://www.facebook.com/","https://www.instagram.com/"],
+    "telephone": "+91-00000-00000",
+    "url": "https://your-domain.example/",
+    "servesCuisine": ["Indian","Mughlai","Bengali"],
+    "priceRange": "₹₹",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Kolkata",
+      "addressRegion": "WB",
+      "postalCode": "700000",
+      "addressCountry": "IN"
+    }
+  }
+  </script>
+</head>
+<body class="bg-white text-gray-800">
+  <!-- Top Bar -->
+  <div class="bg-black text-white text-sm">
+    <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-2">
+      <p>📍 Kolkata • 🇮🇳 Indian Cuisine • ✓ Quality • ✓ Hospitality</p>
+      <a href="tel:+910000000000" class="underline">Call: +91 00000 00000</a>
+    </div>
+  </div>
+
+  <!-- Header / Nav -->
+  <header class="sticky top-0 z-30 bg-white/80 backdrop-blur border-b">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-2xl" style="background:linear-gradient(135deg,var(--coral),var(--mustard))"></div>
+        <div>
+          <h1 class="text-xl font-extrabold tracking-tight">Fusion Catering Group</h1>
+          <p class="text-xs text-gray-500 -mt-1">Best Service • Quality Food • Hospitality</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 font-medium">
+        <a href="#about" class="hover:text-gray-900 text-gray-600">About</a>
+        <a href="#menu" class="hover:text-gray-900 text-gray-600">Menu</a>
+        <a href="#services" class="hover:text-gray-900 text-gray-600">Services</a>
+        <a href="#gallery" class="hover:text-gray-900 text-gray-600">Gallery</a>
+        <a href="#contact" class="hover:text-gray-900 text-gray-600">Contact</a>
+        <a href="#book" class="px-4 py-2 rounded-xl text-white" style="background:linear-gradient(135deg,var(--mint),var(--coral))">Book Now</a>
+      </nav>
+      <button id="menuBtn" class="md:hidden p-2 rounded-lg border">☰</button>
+    </div>
+    <!-- mobile -->
+    <div id="mobileMenu" class="hidden md:hidden border-t bg-white">
+      <div class="px-4 py-3 grid gap-2">
+        <a href="#about" class="py-2">About</a>
+        <a href="#menu" class="py-2">Menu</a>
+        <a href="#services" class="py-2">Services</a>
+        <a href="#gallery" class="py-2">Gallery</a>
+        <a href="#contact" class="py-2">Contact</a>
+        <a href="#book" class="py-2 font-semibold">Book Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 py-14 grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="badge inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs bg-white border">🎉 Catering for Weddings • Birthdays • Corporate</span>
+        <h2 class="mt-4 text-4xl md:text-5xl font-extrabold leading-tight">Premium Indian Catering in <span style="color:var(--coral)">Kolkata</span></h2>
+        <p class="mt-4 text-gray-600">We bring authentic flavours, warm hospitality, and seamless service to your special events. Fully customisable menus — Bengali, North Indian, Mughlai, seafood & more.</p>
+        <div class="mt-6 flex gap-3">
+          <a href="#book" class="px-5 py-3 rounded-xl text-white font-semibold" style="background:linear-gradient(135deg,var(--mustard),var(--coral))">Book Your Date</a>
+          <a href="https://wa.me/910000000000?text=Hi%20Fusion%20Catering%20Group%2C%20I%20want%20to%20book%20a%20catering%20service" target="_blank" class="px-5 py-3 rounded-xl border font-semibold">WhatsApp Us</a>
+        </div>
+        <p class="mt-3 text-sm text-gray-500">বাংলায় কথা বলুন — কাস্টম মেনু ও বাজেট অনুযায়ী পরামর্শ পাওয়া যাবে।</p>
+      </div>
+      <div class="relative">
+        <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl border" style="background:linear-gradient(135deg,var(--mint),var(--mustard))">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200&auto=format&fit=crop" alt="Indian catering dishes" class="w-full h-full object-cover mix-blend-multiply">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="bg-gray-50 border-y">
+    <div class="max-w-7xl mx-auto px-4 py-14 grid md:grid-cols-3 gap-8">
+      <div class="md:col-span-2">
+        <h3 class="text-3xl font-bold">আমাদের সম্পর্কে</h3>
+        <p class="mt-3 text-gray-600">Fusion Catering Group হল কলকাতাভিত্তিক একটি প্রিমিয়াম ক্যাটারিং টিম। আমরা উৎকৃষ্ট উপকরণ, পরিচ্ছন্ন কিচেন এবং স্মার্ট সার্ভিসের মাধ্যমে আপনার অনুষ্ঠানকে স্মরণীয় করে তুলি।</p>
+        <div class="mt-6 grid sm:grid-cols-3 gap-4">
+          <div class="p-5 rounded-2xl border bg-white"><p class="text-2xl font-extrabold">500+</p><p class="text-sm text-gray-600">Events served</p></div>
+          <div class="p-5 rounded-2xl border bg-white"><p class="text-2xl font-extrabold">4.8★</p><p class="text-sm text-gray-600">Avg. rating</p></div>
+          <div class="p-5 rounded-2xl border bg-white"><p class="text-2xl font-extrabold">100%</p><p class="text-sm text-gray-600">Hygiene & QC</p></div>
+        </div>
+      </div>
+      <div class="p-6 rounded-3xl border bg-white">
+        <h4 class="font-bold text-lg">Why choose us</h4>
+        <ul class="mt-3 space-y-2 text-gray-700 list-disc list-inside">
+          <li>Custom menus & tastings</li>
+          <li>Serving team & live counters</li>
+          <li>Veg / Non‑veg separate kitchens</li>
+          <li>On‑time delivery & setup</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Highlights -->
+  <section id="menu" class="">
+    <div class="max-w-7xl mx-auto px-4 py-14">
+      <h3 class="text-3xl font-bold">Menu Highlights</h3>
+      <p class="mt-2 text-gray-600">Bhetki Fish Fry • Gondhoraj Chicken • Achari Murgh Tempura • Prawn Malai Curry • Mutton Kosha • Blue Lagoon & Watermelon Mojito</p>
+
+      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card -->
+        <div class="rounded-3xl overflow-hidden border bg-white">
+          <img class="h-44 w-full object-cover" src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop" alt="Starter combo"/>
+          <div class="p-5">
+            <h4 class="font-semibold">Starters Combo</h4>
+            <p class="text-sm text-gray-600">Chicken • Fish • Prawn — all in one platter.</p>
+          </div>
+        </div>
+        <div class="rounded-3xl overflow-hidden border bg-white">
+          <img class="h-44 w-full object-cover" src="https://images.unsplash.com/photo-1617191519400-0f345962f8d3?q=80&w=800&auto=format&fit=crop" alt="Mutton kosha"/>
+          <div class="p-5">
+            <h4 class="font-semibold">Mutton Kosha & Pulao</h4>
+            <p class="text-sm text-gray-600">A crowd‑favourite main course pairing.</p>
+          </div>
+        </div>
+        <div class="rounded-3xl overflow-hidden border bg-white">
+          <img class="h-44 w-full object-cover" src="https://images.unsplash.com/photo-1617195737493-3a2d46ab5a9c?q=80&w=800&auto=format&fit=crop" alt="Prawn curry"/>
+          <div class="p-5">
+            <h4 class="font-semibold">Prawn Malai Curry</h4>
+            <p class="text-sm text-gray-600">Rich, creamy, and delicately spiced.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="bg-gray-50 border-y">
+    <div class="max-w-7xl mx-auto px-4 py-14">
+      <h3 class="text-3xl font-bold">Services</h3>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-3xl border bg-white">
+          <h4 class="font-semibold">Wedding & Reception</h4>
+          <p class="text-sm text-gray-600 mt-2">Full‑service catering with live counters, décor coordination and service staff.</p>
+        </div>
+        <div class="p-6 rounded-3xl border bg-white">
+          <h4 class="font-semibold">Corporate Events</h4>
+          <p class="text-sm text-gray-600 mt-2">Conferences, office parties, team lunches — punctual and professional.</p>
+        </div>
+        <div class="p-6 rounded-3xl border bg-white">
+          <h4 class="font-semibold">Home & Social</h4>
+          <p class="text-sm text-gray-600 mt-2">Birthdays, anniversaries and intimate gatherings with curated menus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <div class="max-w-7xl mx-auto px-4 py-14">
+      <h3 class="text-3xl font-bold">Gallery</h3>
+      <div class="mt-6 grid grid-cols-2 md:grid-cols-4 gap-3">
+        <img class="rounded-2xl h-40 w-full object-cover" src="https://images.unsplash.com/photo-1526312426976-593c2b999009?q=80&w=800&auto=format&fit=crop" alt="Food 1" />
+        <img class="rounded-2xl h-40 w-full object-cover" src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop" alt="Food 2" />
+        <img class="rounded-2xl h-40 w-full object-cover" src="https://images.unsplash.com/photo-1504674900247-0833df9cc836?q=80&w=800&auto=format&fit=crop" alt="Food 3" />
+        <img class="rounded-2xl h-40 w-full object-cover" src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=800&auto=format&fit=crop" alt="Food 4" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking CTA -->
+  <section id="book" class="relative">
+    <div class="max-w-7xl mx-auto px-4 py-14">
+      <div class="rounded-3xl p-8 md:p-10 border overflow-hidden" style="background:linear-gradient(135deg,rgba(61,220,151,.10),rgba(255,107,107,.10))">
+        <div class="grid md:grid-cols-3 gap-6 items-center">
+          <div class="md:col-span-2">
+            <h3 class="text-2xl font-extrabold">Book your date in 60 seconds</h3>
+            <p class="mt-2 text-gray-700">Tap to book via WhatsApp or use our booking form. We'll confirm within minutes.</p>
+          </div>
+          <div class="flex md:justify-end gap-3">
+            <a href="https://wa.me/910000000000?text=I%20want%20to%20book%20Fusion%20Catering%20Group%20for%20my%20event" target="_blank" class="px-5 py-3 rounded-xl text-white font-semibold" style="background:linear-gradient(135deg,var(--mint),var(--coral))">WhatsApp Booking</a>
+            <a href="https://docs.google.com/forms/" target="_blank" class="px-5 py-3 rounded-xl border font-semibold bg-white">Open Form</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-gray-50 border-y">
+    <div class="max-w-7xl mx-auto px-4 py-14 grid md:grid-cols-2 gap-8 items-start">
+      <div>
+        <h3 class="text-3xl font-bold">Contact</h3>
+        <p class="mt-2 text-gray-600">Call or message us for menus & quotes.</p>
+        <div class="mt-6 space-y-3 text-gray-700">
+          <p>📞 <a class="underline" href="tel:+910000000000">+91 00000 00000</a></p>
+          <p>💬 <a class="underline" href="https://wa.me/910000000000" target="_blank">WhatsApp chat</a></p>
+          <p>📧 <a class="underline" href="mailto:fusioncatering@example.com">fusioncatering@example.com</a></p>
+          <p>📍 Kolkata, West Bengal</p>
+        </div>
+      </div>
+      <div>
+        <div class="aspect-[16/9] rounded-3xl overflow-hidden border">
+          <!-- Replace src with your Google Maps embed link -->
+          <iframe class="w-full h-full" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3683.097586938152!2d88.3639!3d22.6100!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDM2JzM2LjAiTiA4OMKwMjEnNTAuMCJF!5e0!3m2!1sen!2sin!4v1690000000000" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10">
+    <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-3 text-sm text-gray-600">
+      <p>© <span id="year"></span> Fusion Catering Group — All rights reserved.</p>
+      <div class="flex items-center gap-3">
+        <a class="underline" href="#about">About</a>
+        <a class="underline" href="#services">Services</a>
+        <a class="underline" href="#book">Book</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    btn?.addEventListener('click',()=>{menu.classList.toggle('hidden')});
+  </script>
+</body>
+</html>
